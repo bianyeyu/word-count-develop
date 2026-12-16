@@ -1,16 +1,16 @@
 {
   "author": "Nova",
   "name": "word-count",
-  "description": "Add a sidebar for word count counting",
+  "description": "Track words and characters in the right sidebar and automatically fill Number columns in Advanced Tables.",
   "enableOnMobile": true,
   "id": "Nova-td683u0",
   "manifestVersion": 1,
   "version": {
     "major": 0,
-    "minor": 6,
-    "patch": 2
+    "minor": 7,
+    "patch": 0
   },
-  "icon": "https://example.com/path/to/your/icon.png",
+  "icon": "https://cdn-icons-png.flaticon.com/512/6134/6134688.png",
   "requestNative": false,
   "repoUrl": "https://github.com/bianyeyu/word-count-develop",
   "requiredScopes": [
